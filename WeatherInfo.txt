@@ -1,0 +1,7 @@
+📍 Location: Karachi, PK
+🌡️ Temperature: 23.1°C (feels like 22.8°C)
+💧 Humidity: 53%
+🌬️ Wind: 1.03 m/s from North-Northeast
+☁️ Condition: Haze — haze
+🌅 Sunrise: 2025-10-19T01:31:42.000Z
+🌇 Sunset: 2025-10-19T13:01:47.000Z
